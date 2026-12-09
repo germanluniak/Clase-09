@@ -5,9 +5,6 @@ Reporte de Checkout MiniModa (datos de ejemplo, Test Run 2) armado en Data Studi
 - [Ver interactivo](https://datastudio.google.com/reporting/65215904-e17a-4246-89bf-8d32d17a80bf)
 - [Ver PDF](mi-reporte.pdf)
 
-## Captura del tablero (opcional)
-<!-- ![Captura del reporte](captura-tablero.png) -->
-
 ## KPI
 
 | Nombre | Fórmula | Decisión que informa | Valor (corrida 2) |
@@ -37,4 +34,4 @@ Son datos ficticios de práctica, sin información real ni personal.
 
 ## Conclusión y acción
 
-<!-- Escribila vos (4 a 8 renglones, empezando con «Conclusión y acción:»). -->
+Conclusión y acción: Con los datos de la corrida 2, el checkout todavía no está listo para liberarse. El Pass Rate es 81,25 % (13 de 16 casos), por debajo de la meta de 95 %. El camino crítico está 100 % cubierto, pero solo 66,67 % aprobado (4 de 6): se probó todo lo importante, pero dos de esos casos fallan, así que la cobertura sola da una falsa tranquilidad. Hay 5 defectos abiertos, 2 de ellos de severidad alta, y la meta es cero altas abiertas. Además, la inestabilidad es de 12,50 % (2 de 16 casos cambiaron de resultado entre corridas), por encima del 5 % esperado, así que parte de los resultados todavía no es confiable. Acción: no liberar; corregir primero los 2 defectos altos y los 2 casos fallidos del camino crítico, y repetir la ejecución de esos casos más los 2 inestables en una corrida 3 antes de volver a decidir.
